@@ -20,20 +20,20 @@
 <div align="center">
 
 ### 💖 Хотите помочь в развитии проекта?
-**Отсканируйте QR-код и задонатьте посильную сумму!**
+**Скопируйте ниже номер криптокошелька и отправьте на него посильную сумму!**
 
 <table>
   <tr>
     <td align="center" width="340">
       <b>USDT — Сеть TRON (TRC20)</b><br /><br />
       <img src="assets/donate-tron-trc20.jpg" alt="QR-код USDT TRON (TRC20)" width="240" /><br /><br />
-      <sub>Адрес кошелька (можно скопировать):</sub><br /><br />
+      <b>Адрес кошелька (можно скопировать) 👇:</b><br /><br />
       <pre><code>TPMdLdE6Nt2MZBxuGY53muy2eK6Ud5F77d</code></pre>
     </td>
     <td align="center" width="340">
       <b>USDT — Сеть TON</b><br /><br />
       <img src="assets/donate-ton.jpg" alt="QR-код USDT TON" width="240" /><br /><br />
-      <sub>Адрес кошелька (можно скопировать):</sub><br /><br />
+      <b>Адрес кошелька (можно скопировать) 👇:</b><br /><br />
       <pre><code>UQDfrJNMiXf7wKJMPglvoROoipo3ty8PdWcSK8gsDKTOQCbU</code></pre>
     </td>
   </tr>
