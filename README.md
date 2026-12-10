@@ -283,63 +283,63 @@
 
 <br/><br/>
 
-### 2. Фильтр категорий новинок
+### 2. Карточка фильма в разделе «Киноновинки»
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob2.jpg">
   <img src="assets/screenshots/mobile/mob2.jpg" alt="Выпадающее меню категорий новинок" width="320" />
 </a>
 
 <br/><br/>
 
-### 3. Подробная карточка фильма с рейтингами и синопсисом
+### 3. Полное описание фильма, открывающееся после клика на кнопку «Подробнее»
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob3.jpg">
   <img src="assets/screenshots/mobile/mob3.jpg" alt="Карточка фильма с полным описанием и рейтингами" width="320" />
 </a>
 
 <br/><br/>
 
-### 4. Окно с полным описанием фильма
+### 4. Поиск раздач в подключенных источниках
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob4.jpg">
   <img src="assets/screenshots/mobile/mob4.jpg" alt="Окно полного описания фильма" width="320" />
 </a>
 
 <br/><br/>
 
-### 5. Выпадающее меню фильтров по качеству
+### 5. Отображение результатов поиска в виде таблицы
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob5.jpg">
   <img src="assets/screenshots/mobile/mob5.jpg" alt="Выбор качества видео на смартфонах" width="320" />
 </a>
 
 <br/><br/>
 
-### 6. Фильтр по диапазону (HDR / Dolby Vision / SDR)
+### 6. Отображение результатов поиска в виде списка
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob6.jpg">
   <img src="assets/screenshots/mobile/mob6.jpg" alt="Выбор динамического диапазона HDR и Dolby Vision" width="320" />
 </a>
 
 <br/><br/>
 
-### 7. Фильтр выбора года выпуска
+### 7. Окно с данными о видео и кнопками действия, открывающееся после клика на раздачу
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob7.jpg">
   <img src="assets/screenshots/mobile/mob7.jpg" alt="Выпадающее окно выбора года" width="320" />
 </a>
 
 <br/><br/>
 
-### 8. Меню параметров сортировки
+### 8. Режим интерфейса, раздел с новинками и сервер потокового вещания в настройках
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob8.jpg">
   <img src="assets/screenshots/mobile/mob8.jpg" alt="Сортировка по сидам, дате и размеру" width="320" />
 </a>
 
 <br/><br/>
 
-### 9. Результаты поиска в режиме «Сетка»
+### 9. Источники поиска (трекеры), функционал обхода блокировок, обновление приложения в настройках
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob9.jpg">
   <img src="assets/screenshots/mobile/mob9.jpg" alt="Результаты поиска раздач в виде сетки" width="320" />
 </a>
 
 <br/><br/>
 
-### 10. Окно настроек приложения в мобильной версии
+### 10. Включенный режим обхода, кнопки очистки истории поиска и просмотров в настройках
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob10.jpg">
   <img src="assets/screenshots/mobile/mob10.jpg" alt="Настройки приложения в мобильной версии" width="320" />
 </a>
