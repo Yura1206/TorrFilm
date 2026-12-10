@@ -147,7 +147,7 @@
 ### 📺 ТВ-версия (Android TV / Google TV)
 
 <details>
-<summary><b>Показать скриншоты ТВ-версии (16 изображений)</b></summary>
+<summary><b>Скриншоты приложения для ТВ</b></summary>
 
 <br/>
 
@@ -270,53 +270,78 @@
 ### 📱 Мобильная версия (Смартфоны и планшеты)
 
 <details>
-<summary><b>Показать скриншоты мобильной версии (10 изображений)</b></summary>
+<summary><b>Скриншоты приложения для мобильных устройств</b></summary>
 
 <br/>
 
 <div align="center">
 
+### 1. Главный экран: витрина «Киноновинки»
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob1.jpg">
-  <img src="assets/screenshots/mobile/mob1.jpg" alt="Мобильная версия TorrFilm — скриншот 1" width="320" />
+  <img src="assets/screenshots/mobile/mob1.jpg" alt="Главный экран витрины Киноновинки в мобильном интерфейсе" width="320" />
 </a>
+
+<br/><br/>
+
+### 2. Фильтр категорий новинок
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob2.jpg">
-  <img src="assets/screenshots/mobile/mob2.jpg" alt="Мобильная версия TorrFilm — скриншот 2" width="320" />
+  <img src="assets/screenshots/mobile/mob2.jpg" alt="Выпадающее меню категорий новинок" width="320" />
 </a>
 
 <br/><br/>
 
+### 3. Подробная карточка фильма с рейтингами и синопсисом
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob3.jpg">
-  <img src="assets/screenshots/mobile/mob3.jpg" alt="Мобильная версия TorrFilm — скриншот 3" width="320" />
+  <img src="assets/screenshots/mobile/mob3.jpg" alt="Карточка фильма с полным описанием и рейтингами" width="320" />
 </a>
+
+<br/><br/>
+
+### 4. Окно с полным описанием фильма
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob4.jpg">
-  <img src="assets/screenshots/mobile/mob4.jpg" alt="Мобильная версия TorrFilm — скриншот 4" width="320" />
+  <img src="assets/screenshots/mobile/mob4.jpg" alt="Окно полного описания фильма" width="320" />
 </a>
 
 <br/><br/>
 
+### 5. Выпадающее меню фильтров по качеству
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob5.jpg">
-  <img src="assets/screenshots/mobile/mob5.jpg" alt="Мобильная версия TorrFilm — скриншот 5" width="320" />
+  <img src="assets/screenshots/mobile/mob5.jpg" alt="Выбор качества видео на смартфонах" width="320" />
 </a>
+
+<br/><br/>
+
+### 6. Фильтр по диапазону (HDR / Dolby Vision / SDR)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob6.jpg">
-  <img src="assets/screenshots/mobile/mob6.jpg" alt="Мобильная версия TorrFilm — скриншот 6" width="320" />
+  <img src="assets/screenshots/mobile/mob6.jpg" alt="Выбор динамического диапазона HDR и Dolby Vision" width="320" />
 </a>
 
 <br/><br/>
 
+### 7. Фильтр выбора года выпуска
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob7.jpg">
-  <img src="assets/screenshots/mobile/mob7.jpg" alt="Мобильная версия TorrFilm — скриншот 7" width="320" />
-</a>
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob8.jpg">
-  <img src="assets/screenshots/mobile/mob8.jpg" alt="Мобильная версия TorrFilm — скриншот 8" width="320" />
+  <img src="assets/screenshots/mobile/mob7.jpg" alt="Выпадающее окно выбора года" width="320" />
 </a>
 
 <br/><br/>
 
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob9.jpg">
-  <img src="assets/screenshots/mobile/mob9.jpg" alt="Мобильная версия TorrFilm — скриншот 9" width="320" />
+### 8. Меню параметров сортировки
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob8.jpg">
+  <img src="assets/screenshots/mobile/mob8.jpg" alt="Сортировка по сидам, дате и размеру" width="320" />
 </a>
+
+<br/><br/>
+
+### 9. Результаты поиска в режиме «Сетка»
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob9.jpg">
+  <img src="assets/screenshots/mobile/mob9.jpg" alt="Результаты поиска раздач в виде сетки" width="320" />
+</a>
+
+<br/><br/>
+
+### 10. Окно настроек приложения в мобильной версии
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob10.jpg">
-  <img src="assets/screenshots/mobile/mob10.jpg" alt="Мобильная версия TorrFilm — скриншот 10" width="320" />
+  <img src="assets/screenshots/mobile/mob10.jpg" alt="Настройки приложения в мобильной версии" width="320" />
 </a>
 
 </div>
