@@ -6,11 +6,11 @@
 
 **Быстрый универсальный агрегатор и поисковик торрент-раздач для смартфонов, планшетов, телевизоров, медиаприставок и проекторов на базе Android, Android TV и Google TV.**
 
-[![Версия](https://img.shields.io/badge/Версия-1.1.0-brightgreen.svg)](https://github.com/Yura1206/TorrFilm/releases)
+[![Версия](https://img.shields.io/badge/Версия-1.1.1-brightgreen.svg)](https://github.com/Yura1206/TorrFilm/releases)
 [![Платформа](https://img.shields.io/badge/Платформа-Android%20%7C%20Android%20TV%206.0%2B-blue.svg)](https://github.com/Yura1206/TorrFilm)
 [![Лицензия](https://img.shields.io/badge/Лицензия-MIT-orange.svg)](LICENSE)
 
-### 📥 [Скачать TorrFilm.apk (v1.1.0)](https://github.com/Yura1206/TorrFilm/releases/latest/download/TorrFilm.apk)
+### 📥 [Скачать TorrFilm.apk (v1.1.1)](https://github.com/Yura1206/TorrFilm/releases/latest/download/TorrFilm.apk)
 *(Прямая ссылка на загрузку актуальной версии)*
 
 </div>
@@ -51,7 +51,27 @@
 
 ---
 
-## 🚀 Что нового в версии 1.1.0
+## 🚀 Что нового в версии 1.1.1
+
+* **🎨 Новое оформление приложения:**
+  * Обновлены иконка приложения (с поддержкой адаптивного фона на смартфонах), баннер для Android TV и заставки при запуске.
+* **⌨️ Удобный ввод с пульта (только для ТВ):**
+  * Поисковая строка и поле адреса сервера в настройках теперь открывают клавиатуру только по нажатию **ОК**, что упрощает навигацию пультом.
+* **🎮 Быстрый возврат к поиску и настройкам (только для ТВ):**
+  * При долгом удержании кнопки пульта **влево** в новинках фокус сразу переходит на иконку микрофона, а при долгом удержании **вправо** — на иконку настроек, без необходимости пролистывать весь список назад.
+* **🎞️ Точное определение 4К фильмов:**
+  * Проверка наличия 4К качества теперь выполняется для всех каталогов (**TMDB**, **Film.ru** и **ТоррентКино**), а не только для ТоррентКино.
+* **🔄 Стабильное переключение вкладок:**
+  * Исправлены сбои и повторная подмена списка при переключении между вкладками новинок, включая вкладку «4К».
+* **🕒 Корректное суточное автообновление:**
+  * Новинки корректно обновляются в фоне раз в 24 часа, а вкладка «Все» больше не отстаёт от «4К».
+* **📖 Исправлены описания фильмов:**
+  * Устранено пропадание русских описаний из каталога TMDB у некоторых новинок.
+
+<details>
+<summary><b>Предыдущие версии (v1.1.0, v1.0.8, v1.0.7, v1.0.6, v1.0.5, v1.0.4, v1.0.3, v1.0.2)</b></summary>
+
+### Версия 1.1.0
 
 * **📱 Полная поддержка смартфонов и планшетов:**
   * Добавлен адаптивный мобильный интерфейс для вертикальной и горизонтальной ориентации экрана, сенсорное управление и удобные выпадающие фильтры.
@@ -66,9 +86,6 @@
   * Исправлен баг, при котором во время листания киноновинок вниз на ТВ могла появляться подрезанная полоса «Киноновинки».
 * **⚡ Стабильность и безопасность:**
   * Общие улучшения производительности, отзывчивости интерфейса и безопасности приложения.
-
-<details>
-<summary><b>Предыдущие версии (v1.0.8, v1.0.7, v1.0.6, v1.0.5, v1.0.4, v1.0.3, v1.0.2)</b></summary>
 
 ### Версия 1.0.8 (Хотфикс)
 
@@ -155,112 +172,112 @@
 
 <div align="center">
 
-### 1. Экран загрузки (заставка) при запуске приложения
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/1.webp">
-  <img src="assets/screenshots/1.webp" alt="Заставка при запуске TorrFilm с мягким свечением и паттерном иконок" width="850" />
+### Экран загрузки (заставка) при запуске приложения
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/1.jpg">
+  <img src="assets/screenshots/1.jpg" alt="Заставка при запуске TorrFilm с мягким свечением и паттерном иконок" width="850" />
 </a>
 
 <br/><br/>
 
-### 2. Главный экран: витрина «Киноновинки» (режим 1×5)
+### Главный экран: витрина «Киноновинки» (режим 1×5)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/2.png">
   <img src="assets/screenshots/2.png" alt="Главный экран с витриной Киноновинки в режиме 1x5" width="850" />
 </a>
 
 <br/><br/>
 
-### 3. Витрина «Киноновинки» в компактном режиме 2×9
+### Витрина «Киноновинки» в компактном режиме 2×9
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/3.png">
   <img src="assets/screenshots/3.png" alt="Витрина Киноновинки в компактном режиме 2x9" width="850" />
 </a>
 
 <br/><br/>
 
-### 4. Карточка фильма с описанием, страной, длительностью и рейтингами (КП, IMDb, TMDB)
+### Карточка фильма с описанием, страной, длительностью и рейтингами (КП, IMDb, TMDB)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/4.png">
   <img src="assets/screenshots/4.png" alt="Карточка фильма с рейтингами Кинопоиск, IMDb, TMDB и описанием" width="850" />
 </a>
 
 <br/><br/>
 
-### 5. Главный экран с отключённой витриной новинок
+### Главный экран с отключённой витриной новинок
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/5.png">
   <img src="assets/screenshots/5.png" alt="Главный экран с отключённой витриной новинок и строкой недавних поисков" width="850" />
 </a>
 
 <br/><br/>
 
-### 6. Экран активного поиска по трекерам с кнопкой отмены
+### Экран активного поиска по трекерам с кнопкой отмены
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/6.png">
   <img src="assets/screenshots/6.png" alt="Индикатор активного поиска раздач на трекерах" width="850" />
 </a>
 
 <br/><br/>
 
-### 7. Результаты поиска в режиме «Сетка» (карточки с постерами)
+### Результаты поиска в режиме «Сетка» (карточки с постерами)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/7.png">
   <img src="assets/screenshots/7.png" alt="Результаты поиска в режиме сетки" width="850" />
 </a>
 
 <br/><br/>
 
-### 8. Результаты поиска в режиме «Список»
+### Результаты поиска в режиме «Список»
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/8.png">
   <img src="assets/screenshots/8.png" alt="Результаты поиска в режиме списка" width="850" />
 </a>
 
 <br/><br/>
 
-### 9. Меню действий с раздачей и рейтингами (КП, IMDb, TMDB)
+### Меню действий с раздачей и рейтингами (КП, IMDb, TMDB)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/9.png">
   <img src="assets/screenshots/9.png" alt="Меню действий с раздачей, рейтингами и кнопками запуска TorrServe" width="850" />
 </a>
 
 <br/><br/>
 
-### 10. Раздел «Просмотренное» (история запущенных раздач)
+### Раздел «Просмотренное» (история запущенных раздач)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/10.png">
   <img src="assets/screenshots/10.png" alt="Раздел Просмотренное с историей запущенных раздач" width="850" />
 </a>
 
 <br/><br/>
 
-### 11. Раздел «Избранное»
+### Раздел «Избранное»
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/11.png">
   <img src="assets/screenshots/11.png" alt="Раздел Избранное с сохранёнными раздачами" width="850" />
 </a>
 
 <br/><br/>
 
-### 12. Настройки: масштаб экрана, значок лаунчера и режим витрины (1×5 / 2×9)
+### Настройки: масштаб экрана, значок лаунчера и режим витрины (1×5 / 2×9)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/12.png">
   <img src="assets/screenshots/12.png" alt="Настройки масштаба интерфейса, вида на домашнем экране и раздела с новинками" width="850" />
 </a>
 
 <br/><br/>
 
-### 13. Настройки: сервер TorrServer и активные трекеры (включая RuTracker)
+### Настройки: сервер TorrServer и активные трекеры (включая RuTracker)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/13.png">
   <img src="assets/screenshots/13.png" alt="Настройки сервера TorrServer и выбора активных трекеров с RuTracker" width="850" />
 </a>
 
 <br/><br/>
 
-### 14. Диагностика обхода блокировок, шлюзов и трекеров, обновление и история
+### Диагностика обхода блокировок, шлюзов и трекеров, обновление и история
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/14.png">
   <img src="assets/screenshots/14.png" alt="Диагностика обхода блокировок, шлюзов Cloudflare, Supabase Edge, трекеров и автообновление" width="850" />
 </a>
 
 <br/><br/>
 
-### 15. Окно авторизации на трекере RuTracker
+### Окно авторизации на трекере RuTracker
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/15.png">
   <img src="assets/screenshots/15.png" alt="Окно входа в аккаунт RuTracker" width="850" />
 </a>
 
 <br/><br/>
 
-### 16. Встроенное окно обновления приложения
+### Встроенное окно обновления приложения
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/16.png">
   <img src="assets/screenshots/16.png" alt="Встроенное окно обновления приложения со списком изменений" width="850" />
 </a>
@@ -278,70 +295,77 @@
 
 <div align="center">
 
-### 1. Главный экран: витрина «Киноновинки»
+### Экран загрузки (заставка) при запуске приложения
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob-zastavka.jpg">
+  <img src="assets/screenshots/mobile/mob-zastavka.jpg" alt="Экран загрузки TorrFilm на мобильном устройстве" width="320" />
+</a>
+
+<br/><br/>
+
+### Главный экран: витрина «Киноновинки»
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob1.jpg">
   <img src="assets/screenshots/mobile/mob1.jpg" alt="Главный экран витрины Киноновинки в мобильном интерфейсе" width="320" />
 </a>
 
 <br/><br/>
 
-### 2. Карточка фильма в разделе «Киноновинки»
+### Карточка фильма в разделе «Киноновинки»
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob2.jpg">
   <img src="assets/screenshots/mobile/mob2.jpg" alt="Выпадающее меню категорий новинок" width="320" />
 </a>
 
 <br/><br/>
 
-### 3. Полное описание фильма, открывающееся после клика на кнопку «Подробнее»
+### Полное описание фильма, открывающееся после клика на кнопку «Подробнее»
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob3.jpg">
   <img src="assets/screenshots/mobile/mob3.jpg" alt="Карточка фильма с полным описанием и рейтингами" width="320" />
 </a>
 
 <br/><br/>
 
-### 4. Поиск раздач в подключенных источниках
+### Поиск раздач в подключенных источниках
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob4.jpg">
   <img src="assets/screenshots/mobile/mob4.jpg" alt="Окно полного описания фильма" width="320" />
 </a>
 
 <br/><br/>
 
-### 5. Отображение результатов поиска в виде таблицы
+### Отображение результатов поиска в виде таблицы
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob5.jpg">
   <img src="assets/screenshots/mobile/mob5.jpg" alt="Выбор качества видео на смартфонах" width="320" />
 </a>
 
 <br/><br/>
 
-### 6. Отображение результатов поиска в виде списка
+### Отображение результатов поиска в виде списка
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob6.jpg">
   <img src="assets/screenshots/mobile/mob6.jpg" alt="Выбор динамического диапазона HDR и Dolby Vision" width="320" />
 </a>
 
 <br/><br/>
 
-### 7. Окно с данными о видео и кнопками действия, открывающееся после клика на раздачу
+### Окно с данными о видео и кнопками действия, открывающееся после клика на раздачу
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob7.jpg">
   <img src="assets/screenshots/mobile/mob7.jpg" alt="Выпадающее окно выбора года" width="320" />
 </a>
 
 <br/><br/>
 
-### 8. Режим интерфейса, раздел с новинками и сервер потокового вещания в настройках
+### Режим интерфейса, раздел с новинками и сервер потокового вещания в настройках
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob8.jpg">
   <img src="assets/screenshots/mobile/mob8.jpg" alt="Сортировка по сидам, дате и размеру" width="320" />
 </a>
 
 <br/><br/>
 
-### 9. Источники поиска (трекеры), функционал обхода блокировок, обновление приложения в настройках
+### Источники поиска (трекеры), функционал обхода блокировок, обновление приложения в настройках
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob9.jpg">
   <img src="assets/screenshots/mobile/mob9.jpg" alt="Результаты поиска раздач в виде сетки" width="320" />
 </a>
 
 <br/><br/>
 
-### 10. Включенный режим обхода, кнопки очистки истории поиска и просмотров в настройках
+### Включенный режим обхода, кнопки очистки истории поиска и просмотров в настройках
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob10.jpg">
   <img src="assets/screenshots/mobile/mob10.jpg" alt="Настройки приложения в мобильной версии" width="320" />
 </a>
