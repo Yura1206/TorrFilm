@@ -35,7 +35,7 @@ jobs:
           else
             echo "Release ${TAG} does not exist. Creating..."
             gh release create "${TAG}" release/TorrFilm.apk \
-              --title "TorrFilm ${TAG} (Android TV)" \
+              --title "TorrFilm ${TAG}" \
               --notes-file .github/release_notes.md \
               ${PRERELEASE_FLAG}
           fi
