@@ -621,7 +621,13 @@ export const TVFilters: React.FC<TVFiltersProps> = ({
                 </svg>
               </span>
               <span className="tv-year-btn-text">
-                {!isSeriesActiveCondition ? '—' : selectedSeason === 'all' ? 'Все' : `${selectedSeason} сезон`}
+                {!isSeriesActiveCondition
+                  ? '—'
+                  : selectedSeason === 'all'
+                  ? 'Все'
+                  : typeof selectedSeason === 'number' && selectedSeason >= 10
+                  ? `${selectedSeason} с.`
+                  : `${selectedSeason} сезон`}
               </span>
               {isSeriesActiveCondition && <span className="tv-year-btn-arrow">▾</span>}
             </button>
