@@ -1,0 +1,32 @@
+{
+  "name": "torrfilm",
+  "version": "1.2.0",
+  "private": true,
+  "description": "TorrFilm — поиск торрентов для Android TV с поддержкой пульта и голосового поиска",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "cap:sync": "cap sync android",
+    "cap:build": "npm run build && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.1",
+    "@capacitor/cli": "^7.0.1",
+    "@capacitor/core": "^7.0.1",
+    "buffer": "^6.0.3",
+    "cheerio": "^1.1.2",
+    "iconv-lite": "^0.7.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.2",
+    "javascript-obfuscator": "^5.12.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.3"
+  }
+}
