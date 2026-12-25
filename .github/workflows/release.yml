@@ -30,7 +30,8 @@ jobs:
           fi
 
           if gh release view "${TAG}" >/dev/null 2>&1; then
-            echo "Release ${TAG} exists. Uploading asset with --clobber..."
+            echo "Release ${TAG} exists. Updating notes and asset with --clobber..."
+            gh release edit "${TAG}" --notes-file .github/release_notes.md
             gh release upload "${TAG}" release/TorrFilm.apk --clobber
           else
             echo "Release ${TAG} does not exist. Creating..."
