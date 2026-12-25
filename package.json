@@ -1,6 +1,6 @@
 {
   "name": "torrfilm",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "private": true,
   "description": "TorrFilm — поиск торрентов для Android TV с поддержкой пульта и голосового поиска",
   "scripts": {
