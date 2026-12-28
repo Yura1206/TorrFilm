@@ -13,6 +13,9 @@
 ### 📥 [Скачать TorrFilm.apk (v1.3.0)](https://github.com/Yura1206/TorrFilm/releases/latest/download/TorrFilm.apk)
 *(Прямая ссылка на загрузку актуальной версии)*
 
+### 💬 [TorrFilm на 4PDA](https://4pda.to/forum/index.php?showtopic=1129288)
+*(Пишите свои отзывы, замечания и пожелания!)*
+
 </div>
 
 ---
