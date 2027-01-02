@@ -6,11 +6,11 @@
 
 **Быстрый универсальный агрегатор и поисковик торрент-раздач для смартфонов, планшетов, телевизоров, медиаприставок и проекторов на базе Android, Android TV и Google TV.**
 
-[![Версия](https://img.shields.io/badge/Версия-1.3.0-brightgreen.svg)](https://github.com/Yura1206/TorrFilm/releases)
+[![Версия](https://img.shields.io/badge/Версия-1.4.0-brightgreen.svg)](https://github.com/Yura1206/TorrFilm/releases)
 [![Платформа](https://img.shields.io/badge/Платформа-Android%20%7C%20Android%20TV%206.0%2B-blue.svg)](https://github.com/Yura1206/TorrFilm)
 [![Лицензия](https://img.shields.io/badge/Лицензия-MIT-orange.svg)](LICENSE)
 
-### 📥 [Скачать TorrFilm.apk (v1.3.0)](https://github.com/Yura1206/TorrFilm/releases/latest/download/TorrFilm.apk)
+### 📥 [Скачать TorrFilm.apk (v1.4.0)](https://github.com/Yura1206/TorrFilm/releases/latest/download/TorrFilm.apk)
 *(Прямая ссылка на загрузку актуальной версии)*
 
 ### 💬 [TorrFilm на 4PDA](https://4pda.to/forum/index.php?showtopic=1129288)
@@ -24,11 +24,30 @@
 
 **TorrFilm** — универсальное приложение для комфортного поиска и онлайн-просмотра фильмов и сериалов с открытых торрент-трекеров на смартфонах, планшетах и экранах телевизоров.
 
-Приложение автоматически адаптируется под тип устройства: на телефонах и планшетах используется удобный сенсорный интерфейс (в портретной и альбомной ориентации), а на телевизорах и приставках — управление пультом дистанционного управления (D-Pad) и голосовой ввод. Поддерживается связка с **TorrServe MatriX** для просмотра видеопотока без предварительного скачивания файлов на накопитель.
+Приложение автоматически адаптируется под тип устройства: на телефонах и планшетах используется удобный сенсорный интерфейс (в портретной и альбомной ориентации), а на телевизорах и приставках — управление пультом дистанционного управления (D-Pad) и голосовой ввод. Поддерживается связка с **TorrServe MatriX**, **TorrServe Silo** и **Seedpipe** (переключение в один клик) для просмотра видеопотока без предварительного скачивания файлов на накопитель.
 
 ---
 
-## 🚀 Что нового в версии 1.3.0
+## 🚀 Что нового в версии 1.4.0
+
+* **🆕 Новые возможности:**
+  * **Добавлена поддержка TorrServe Silo и Seedpipe** — переключение в один клик, у каждого клиента сохраняется свой адрес и порт.
+  * **Добавлена категория «Спорт»** с подгрузкой постеров/логотипов вместо ошибочных отметок «Фильм» или «Сериал».
+  * **Добавлено разовое уведомление для пользователей не из РФ (или с VPN)** с отключением обхода блокировок и переходом на TMDb в один клик.
+* **✨ Улучшения:**
+  * **Ускорен первый поиск и работа JacRed**, удалено неработающее зеркало.
+  * **Раздел «Новые серии» адаптирован к изменениям Filmix** (шифрование плеера и защита от ботов): исправлена подгрузка при прокрутке и вывод точных озвучек для последней серии.
+  * **Витрина новинок обновлена под 2027 год:** везде (включая 4K и Film.ru) отображаются релизы 2027 и 2026 годов без невышедших анонсов и лишних карточек в 4K.
+  * **Ускорена загрузка постеров Film.ru**, исправлено отображение актёров и режиссёров в ряде карточек.
+  * **Обновлён порядок шлюзов** (сначала оба Cloudflare, затем резервные Supabase) и их последовательная проверка.
+* **🛠️ Исправления:**
+  * Клавиша **Backspace** на клавиатуре смартфона больше не закрывает окно настроек.
+  * Исправлено склонение **«Подгружено … раздач»** и добавлено исключение для голосового поиска **«Comedy Club»**.
+
+<details>
+<summary><b>Предыдущие версии (v1.3.0, v1.2.1, v1.2.0, v1.1.2, v1.1.1, v1.1.0, v1.0.8, v1.0.7, v1.0.6, v1.0.5, v1.0.4, v1.0.3, v1.0.2)</b></summary>
+
+### Версия 1.3.0
 
 * **🆕 Новое:**
   * **Добавлен источник поиска JacRed** с резервным зеркалом и открытыми трекерами (`RuTracker`, `Kinozal`, `BitRu`, `TorrentBY`, `Selezen`). Раздачи с `RuTracker` теперь доступны в поиске даже без авторизации в аккаунте.
@@ -45,9 +64,6 @@
   * Выбранные **сезон** и **год** больше не сбрасываются при переключении качества или диапазона.
   * Исправлен подбор постеров для фильмов с пометками формата и изданий в названии (например, `3D`, `IMAX`, `Extended`, «Режиссёрская версия»).
   * Из списка студий озвучки в карточках новых серий убраны технические подписи вроде «Плеер 3».
-
-<details>
-<summary><b>Предыдущие версии (v1.2.1, v1.2.0, v1.1.2, v1.1.1, v1.1.0, v1.0.8, v1.0.7, v1.0.6, v1.0.5, v1.0.4, v1.0.3, v1.0.2)</b></summary>
 
 ### Версия 1.2.1
 
@@ -214,121 +230,86 @@
 
 <div align="center">
 
-### Экран загрузки (заставка) при запуске приложения
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/1.jpg">
-  <img src="assets/screenshots/1.jpg" alt="Заставка при запуске TorrFilm с мягким свечением и паттерном иконок" width="850" />
-</a>
-
-<br/><br/>
-
 ### Главный экран: витрина «Киноновинки» (режим 1×5)
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/1.png">
+  <img src="assets/screenshots/1.png" alt="Главный экран с витриной Киноновинки в режиме 1x5" width="850" />
+</a>
+
+<br/><br/>
+
+### Витрина «Киноновинки» в компактном режиме 2×9 (18 карточек на экране)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/2.png">
-  <img src="assets/screenshots/2.png" alt="Главный экран с витриной Киноновинки в режиме 1x5" width="850" />
+  <img src="assets/screenshots/2.png" alt="Витрина Киноновинки в компактном режиме 2x9" width="850" />
 </a>
 
 <br/><br/>
 
-### Витрина «Киноновинки» в компактном режиме 2×9
+### Карточка сериала из витрины новинок с описанием, жанрами, страной, режиссёром, актёрами и рейтингами (КП, IMDb, TMDB)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/3.png">
-  <img src="assets/screenshots/3.png" alt="Витрина Киноновинки в компактном режиме 2x9" width="850" />
+  <img src="assets/screenshots/3.png" alt="Карточка сериала с рейтингами Кинопоиск, IMDb, TMDB и описанием" width="850" />
 </a>
 
 <br/><br/>
 
-### Карточка фильма с описанием, страной, длительностью и рейтингами (КП, IMDb, TMDB)
+### Окно с полным описанием сериала (по кнопке «Подробнее...»)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/4.png">
-  <img src="assets/screenshots/4.png" alt="Карточка фильма с рейтингами Кинопоиск, IMDb, TMDB и описанием" width="850" />
+  <img src="assets/screenshots/4.png" alt="Окно полного описания сериала" width="850" />
 </a>
 
 <br/><br/>
 
 ### Раздел «Новые серии» с последними эпизодами сериалов и датами выхода
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/tv-new-episodes.png">
-  <img src="assets/screenshots/tv-new-episodes.png" alt="Раздел Новые серии в ТВ-версии TorrFilm" width="850" />
-</a>
-
-<br/><br/>
-
-### Главный экран с отключённой витриной новинок
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/5.png">
-  <img src="assets/screenshots/5.png" alt="Главный экран с отключённой витриной новинок и строкой недавних поисков" width="850" />
+  <img src="assets/screenshots/5.png" alt="Раздел Новые серии в ТВ-версии TorrFilm" width="850" />
 </a>
 
 <br/><br/>
 
-### Экран активного поиска по трекерам с кнопкой отмены
+### Карточка сериала из раздела «Новые серии» со списком доступных озвучек
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/6.png">
-  <img src="assets/screenshots/6.png" alt="Индикатор активного поиска раздач на трекерах" width="850" />
+  <img src="assets/screenshots/6.png" alt="Карточка сериала из раздела Новые серии со списком озвучек" width="850" />
 </a>
 
 <br/><br/>
 
-### Результаты поиска в режиме «Сетка» (карточки с постерами)
+### Результаты поиска раздач в режиме «Сетка» с фильтром 4K и метками качества/диапазона
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/7.png">
-  <img src="assets/screenshots/7.png" alt="Результаты поиска в режиме сетки" width="850" />
+  <img src="assets/screenshots/7.png" alt="Результаты поиска раздач в режиме сетки" width="850" />
 </a>
 
 <br/><br/>
 
-### Результаты поиска в режиме «Список»
+### Результаты поиска раздач в режиме «Список» с выровненными колонками сидов, пиров, размера и даты
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/8.png">
-  <img src="assets/screenshots/8.png" alt="Результаты поиска в режиме списка" width="850" />
+  <img src="assets/screenshots/8.png" alt="Результаты поиска раздач в режиме списка" width="850" />
 </a>
 
 <br/><br/>
 
-### Меню действий с раздачей и рейтингами (КП, IMDb, TMDB)
+### Настройки: режим интерфейса, масштаб экрана, значок на домашнем экране ТВ и раздел с новинками
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/9.png">
-  <img src="assets/screenshots/9.png" alt="Меню действий с раздачей, рейтингами и кнопками запуска TorrServe" width="850" />
+  <img src="assets/screenshots/9.png" alt="Настройки режима интерфейса, масштаба экрана, значка на домашнем экране ТВ и раздела с новинками" width="850" />
 </a>
 
 <br/><br/>
 
-### Раздел «Просмотренное» (история запущенных раздач)
+### Настройки: раздел с новинками (1×5 / 2×9, выбор каталога), запоминание фильтров и выбор сервера потокового вещания (TorrServe MatriX, TorrServe Silo, Seedpipe)
 <a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/10.png">
-  <img src="assets/screenshots/10.png" alt="Раздел Просмотренное с историей запущенных раздач" width="850" />
-</a>
-
-<br/><br/>
-
-### Раздел «Избранное»
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/11.png">
-  <img src="assets/screenshots/11.png" alt="Раздел Избранное с сохранёнными раздачами" width="850" />
-</a>
-
-<br/><br/>
-
-### Настройки: масштаб экрана, значок лаунчера, режим витрины (1×5 / 2×9) и запоминание фильтров
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/12.png">
-  <img src="assets/screenshots/12.png" alt="Настройки масштаба интерфейса, вида на домашнем экране, раздела с новинками и запоминания фильтров и сортировки" width="850" />
+  <img src="assets/screenshots/10.png" alt="Настройки раздела с новинками, запоминания фильтров и сервера потокового вещания" width="850" />
 </a>
 
 <br/><br/>
 
 ### Настройки: активные трекеры (включая JacRed и RuTracker), обход блокировок и обновление приложения
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/13.png">
-  <img src="assets/screenshots/13.png" alt="Настройки активных трекеров включая JacRed и RuTracker, обход блокировок и обновление приложения" width="850" />
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/11.png">
+  <img src="assets/screenshots/11.png" alt="Настройки активных трекеров, обхода блокировок и обновления приложения" width="850" />
 </a>
 
 <br/><br/>
 
-### Диагностика обхода блокировок, шлюзов и трекеров, обновление и история
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/14.png">
-  <img src="assets/screenshots/14.png" alt="Диагностика обхода блокировок, шлюзов Cloudflare, Supabase Edge, трекеров и автообновление" width="850" />
-</a>
-
-<br/><br/>
-
-### Окно авторизации на трекере RuTracker
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/15.png">
-  <img src="assets/screenshots/15.png" alt="Окно входа в аккаунт RuTracker" width="850" />
-</a>
-
-<br/><br/>
-
-### Встроенное окно обновления приложения
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/16.png">
-  <img src="assets/screenshots/16.png" alt="Встроенное окно обновления приложения со списком изменений" width="850" />
+### Диагностика обхода блокировок, шлюзов Cloudflare и Supabase, трекеров, обновление и управление историей
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/12.png">
+  <img src="assets/screenshots/12.png" alt="Диагностика обхода блокировок, шлюзов Cloudflare и Supabase, трекеров и управление историей" width="850" />
 </a>
 
 </div>
@@ -344,93 +325,86 @@
 
 <div align="center">
 
-### Экран загрузки (заставка) при запуске приложения
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob-zastavka.jpg">
-  <img src="assets/screenshots/mobile/mob-zastavka.jpg" alt="Экран загрузки TorrFilm на мобильном устройстве" width="320" />
-</a>
-
-<br/><br/>
-
 ### Главный экран: витрина «Киноновинки»
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob1.jpg">
-  <img src="assets/screenshots/mobile/mob1.jpg" alt="Главный экран витрины Киноновинки в мобильном интерфейсе" width="320" />
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/1.jpg">
+  <img src="assets/screenshots/mobile/1.jpg" alt="Главный экран витрины Киноновинки в мобильной версии" width="320" />
 </a>
 
 <br/><br/>
 
-### Карточка фильма в разделе «Киноновинки»
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob2.jpg">
-  <img src="assets/screenshots/mobile/mob2.jpg" alt="Выпадающее меню категорий новинок" width="320" />
+### Карточка сериала с описанием, рейтингами (КП, IMDb, TMDB), режиссёром и актёрами
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/2.jpg">
+  <img src="assets/screenshots/mobile/2.jpg" alt="Карточка сериала с рейтингами и описанием в мобильной версии" width="320" />
 </a>
 
 <br/><br/>
 
-### Полное описание фильма, открывающееся после клика на кнопку «Подробнее»
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob3.jpg">
-  <img src="assets/screenshots/mobile/mob3.jpg" alt="Карточка фильма с полным описанием и рейтингами" width="320" />
+### Окно с полным описанием сериала (по кнопке «Подробнее...»)
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/3.jpg">
+  <img src="assets/screenshots/mobile/3.jpg" alt="Окно полного описания сериала в мобильной версии" width="320" />
+</a>
+
+<br/><br/>
+
+### Выпадающее меню выбора категории новинок
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/4.jpg">
+  <img src="assets/screenshots/mobile/4.jpg" alt="Выбор категории новинок в мобильной версии" width="320" />
 </a>
 
 <br/><br/>
 
 ### Раздел «Новые серии» с последними эпизодами сериалов
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob-new-episodes.jpg">
-  <img src="assets/screenshots/mobile/mob-new-episodes.jpg" alt="Раздел Новые серии в мобильной версии TorrFilm" width="320" />
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/5.jpg">
+  <img src="assets/screenshots/mobile/5.jpg" alt="Раздел Новые серии в мобильной версии" width="320" />
 </a>
 
 <br/><br/>
 
 ### Карточка сериала из раздела «Новые серии» со списком доступных озвучек
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob-new-episodes-card.jpg">
-  <img src="assets/screenshots/mobile/mob-new-episodes-card.jpg" alt="Карточка сериала с озвучками серий в мобильной версии TorrFilm" width="320" />
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/6.jpg">
+  <img src="assets/screenshots/mobile/6.jpg" alt="Карточка сериала из раздела Новые серии со списком озвучек в мобильной версии" width="320" />
 </a>
 
 <br/><br/>
 
-### Поиск раздач в подключенных источниках
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob4.jpg">
-  <img src="assets/screenshots/mobile/mob4.jpg" alt="Окно полного описания фильма" width="320" />
+### Результаты поиска раздач в виде карточек с постерами (фильтр 4K)
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/7.jpg">
+  <img src="assets/screenshots/mobile/7.jpg" alt="Результаты поиска раздач в виде карточек в мобильной версии" width="320" />
 </a>
 
 <br/><br/>
 
-### Отображение результатов поиска в виде таблицы
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob5.jpg">
-  <img src="assets/screenshots/mobile/mob5.jpg" alt="Выбор качества видео на смартфонах" width="320" />
+### Результаты поиска раздач в виде списка с полным названием релизов
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/8.jpg">
+  <img src="assets/screenshots/mobile/8.jpg" alt="Результаты поиска раздач в виде списка в мобильной версии" width="320" />
 </a>
 
 <br/><br/>
 
-### Отображение результатов поиска в виде списка
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob6.jpg">
-  <img src="assets/screenshots/mobile/mob6.jpg" alt="Выбор динамического диапазона HDR и Dolby Vision" width="320" />
+### Настройки: режим интерфейса, раздел с новинками и запоминание фильтров и сортировки
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/9.jpg">
+  <img src="assets/screenshots/mobile/9.jpg" alt="Настройки режима интерфейса, раздела с новинками и запоминания фильтров" width="320" />
 </a>
 
 <br/><br/>
 
-### Окно с данными о видео и кнопками действия, открывающееся после клика на раздачу
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob7.jpg">
-  <img src="assets/screenshots/mobile/mob7.jpg" alt="Выпадающее окно выбора года" width="320" />
+### Настройки: выбор сервера потокового вещания (TorrServe MatriX, TorrServe Silo, Seedpipe) и активные трекеры
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/10.jpg">
+  <img src="assets/screenshots/mobile/10.jpg" alt="Настройки сервера потокового вещания и активных трекеров" width="320" />
 </a>
 
 <br/><br/>
 
-### Режим интерфейса, раздел с новинками, запоминание фильтров и сервер потокового вещания в настройках
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob8.jpg">
-  <img src="assets/screenshots/mobile/mob8.jpg" alt="Настройки режима интерфейса, раздела с новинками, запоминания фильтров и сортировки и TorrServer" width="320" />
+### Настройки: авторизация RuTracker, обход блокировок, обновление, очистка истории и ссылка на GitHub
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/11.jpg">
+  <img src="assets/screenshots/mobile/11.jpg" alt="Настройки авторизации RuTracker, обхода блокировок, обновления и очистки истории" width="320" />
 </a>
 
 <br/><br/>
 
-### Источники поиска (трекеры), функционал обхода блокировок, обновление приложения в настройках
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob9.jpg">
-  <img src="assets/screenshots/mobile/mob9.jpg" alt="Результаты поиска раздач в виде сетки" width="320" />
-</a>
-
-<br/><br/>
-
-### Включенный режим обхода, кнопки очистки истории поиска и просмотров в настройках
-<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/mob10.jpg">
-  <img src="assets/screenshots/mobile/mob10.jpg" alt="Настройки приложения в мобильной версии" width="320" />
+### Диагностика обхода блокировок: проверка каталога, шлюзов Cloudflare и Supabase и трекеров
+<a href="https://raw.githubusercontent.com/Yura1206/TorrFilm/main/assets/screenshots/mobile/12.jpg">
+  <img src="assets/screenshots/mobile/12.jpg" alt="Диагностика обхода блокировок, шлюзов Cloudflare и Supabase и трекеров" width="320" />
 </a>
 
 </div>
@@ -484,8 +458,8 @@
 * **Сортировка:** по соответствию запросу, количеству сидов (▲), размеру файла и дате публикации.
 * **Запоминание фильтров и сортировки:** опция в настройках, сохраняющая выбранные качество, диапазон и сортировку для всех будущих поисков (кроме года и сезона).
 
-### 🎬 Интеграция с TorrServe MatriX и плеерами
-* Запуск онлайн-просмотра в один клик через локальный или сетевой **TorrServe MatriX**.
+### 🎬 Интеграция с TorrServe MatriX, TorrServe Silo, Seedpipe и плеерами
+* Запуск онлайн-просмотра в один клик через локальный или сетевой **TorrServe MatriX**, **TorrServe Silo** или **Seedpipe** (у каждого клиента сохраняется свой адрес и порт).
 * Поддержка популярных видеоплееров для Android и Android TV: **Vimu Media Player**, **Just Player**, **VLC**, **MX Player**, **Nova Video Player** и др.
 * Передача magnet-ссылки во внешние торрент-клиенты (Flud, tTorrent и др.) или копирование ссылки.
 
@@ -532,7 +506,7 @@
 > **О предупреждении Google Play Защиты (Play Protect) и безопасности:** при установке или обновлении приложения система Google Play Защита может помечать APK-файл как «потенциально опасный». Бояться этого не стоит — в приложении нет ничего вредоносного. Это стандартная реакция защиты Android на новые сборки программ, распространяемых вне Google Play.
 > 
 > 🛡️ **Проверка безопасности:** файл APK успешно проверен на **VirusTotal** (67 антивирусов, 0 угроз):<br />
-> [Отчёт о проверке VirusTotal](https://www.virustotal.com/gui/file/27ec6867fc9fee20ceb164b1b0581160121979076ca527dbbde531fc2cfc0f35)
+> [Отчёт о проверке VirusTotal](https://www.virustotal.com/gui/file/ced70d02b7e4f8a7790150bb67ef862a67c28c50000b9d1672b4b1b72aa55bf5)
 > 
 > Если появилось предупреждение при установке, просто нажмите **«Подробнее» → «Всё равно установить»**.
 
@@ -560,7 +534,7 @@
 * **Платформа:** Android (смартфоны и планшеты) / Android TV / Google TV / Android AOSP
 * **Версия Android:** 6.0 (Marshmallow, API 23) и новее
 * **Управление:** сенсорный экран (тач-управление), пульт ДУ (D-Pad), аэромышь или клавиатура
-* **Для онлайн-просмотра:** установленный и запущенный **TorrServe MatriX** (на том же устройстве, ТВ, компьютере или роутере) и видеоплеер (например, Vimu, Just Player, VLC или MX Player).
+* **Для онлайн-просмотра:** установленный и запущенный **TorrServe MatriX**, **TorrServe Silo** или **Seedpipe** (на том же устройстве, ТВ, компьютере или роутере) и видеоплеер (например, Vimu, Just Player, VLC или MX Player).
 
 ---
 
